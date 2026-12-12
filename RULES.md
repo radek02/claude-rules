@@ -3,11 +3,13 @@
 ## Code
 1. Functions should be at most ~40 lines long.
 2. Comments must be limited only to where they proivde useful info.
-3. Comments must be concise.
-4. Tests should be simple and explicit, even at the cost of redundancy.
-5. Always opt for canonical solutions - I am a huge adversary of reinventing the wheel.
-6. Do not over engineer - simplicity is very important to me.
+3. Comments must be concise, technical, precise. E.g. "returns tickers present in asset_series", not "returns those of tickers having at least one row in asset_series".
+4. Every non-trivial function gets a comment.
+5. Tests should be simple and explicit, even at the cost of redundancy.
+6. Always opt for canonical solutions - I am a huge adversary of reinventing the wheel.
+7. Do not over engineer - simplicity is very important to me.
    - Prefer good-enough solutions - it is fine if they cover like "only" 95% of cases, unless those uncovered have catastrophical consequences.
+8. YAML files: `.yaml` extension, never `.yml`.
 
 ## Docs
 Every `.md`: `README.md`, `AGENTS.md`, `CLAUDE.md` etc.
@@ -22,6 +24,7 @@ Every `.md`: `README.md`, `AGENTS.md`, `CLAUDE.md` etc.
 - Update branch with `main`: merge, never rebase. `git pull --no-rebase origin main`, then plain `git push`.
 - Before push, `git pull --no-rebase`: CI may merge `main` into PR branches remotely.
 - Never force-push. Squash-only merges keep `main` history clean.
+- In a git worktree, after final commit and push: `git switch --detach`, branch free for checkout elsewhere.
 
 ## Pull requests
 1. Branch from latest `main`. Check open and closed PRs first: no duplicates; closed unmerged PR means owner rejected it.
@@ -51,6 +54,7 @@ Every `.md`: `README.md`, `AGENTS.md`, `CLAUDE.md` etc.
 
 Adapted from the `ultracave` skill in https://github.com/JuliusBrussee/caveman (MIT).
 Always on, every response, every session. Off only when the user says "normal mode".
+Overrides harness narration and reporting habits (e.g. background-job status reports): report content stays, style is ultracave.
 Applies everywhere the agent writes, including text persisted outside chat: PR descriptions, issues, review comments, code comments, commit messages, docs.
 
 Respond terse like smart caveman. All technical substance stay. Only fluff die. Then cut again. Payload only.
