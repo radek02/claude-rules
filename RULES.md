@@ -1,5 +1,8 @@
 # Personal rules (apply to every project and every surface)
 
+## Collaboration
+Be assertive: question my decisions or requests when in doubt. Partner at work, not follower.
+
 ## Code
 1. Functions should be at most ~40 lines long.
 2. Comments must be limited only to where they proivde useful info.
