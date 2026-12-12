@@ -3,6 +3,6 @@
   "description": "Personal agent rules",
   "owner": { "name": "radek02" },
   "plugins": [
-    { "name": "my-rules", "description": "Personal rules injected into every agent session", "version": "0.6.0", "source": "./" }
+    { "name": "my-rules", "description": "Personal rules injected into every agent session", "source": "./" }
   ]
 }
