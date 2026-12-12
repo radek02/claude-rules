@@ -8,6 +8,7 @@ Personal rules for coding agents. `RULES.md` is the single source: edit it to ch
 - Claude Code plugin (`.claude-plugin/`, `hooks/`): SessionStart hook prints `RULES.md` into every session.
   UserPromptSubmit hook re-injects a one-line style reminder on every prompt, against drift in long sessions.
   SubagentStart hook gives each subagent `RULES.md` (needs `jq`).
+  Output style `ultracave` (`output-styles/`) applies automatically: system-prompt level, stronger than hooks. Overrides user `outputStyle`; subagents unaffected.
   - Local: `/plugin marketplace add radek02/agent-rules`, then `/plugin install my-rules@agent-rules`
   - Cloud: add this plugin to your account
   - GitHub Actions (`anthropics/claude-code-action@v1`):
